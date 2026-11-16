@@ -8,7 +8,7 @@
 
 <meta name="viewport" content="width=1200"/>
 
-<meta name="zx-dashboard-build" content="2026-11-09-pain-1123"/>
+<meta name="zx-dashboard-build" content="2026-11-16-pain-1153"/>
 
 <title>朝曦家办·产品中心 · 数据驾驶舱</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d6a4f'/%3E%3Cpath d='M9 22 Q9 10 16 8 Q23 10 23 22' stroke='%23b7e4c7' stroke-width='1.5' fill='none'/%3E%3Cpath d='M16 8 L16 24' stroke='%2374c69d' stroke-width='1.5'/%3E%3Cpath d='M16 14 Q11 12 9 15' stroke='%2395d5b2' stroke-width='1.2' fill='none'/%3E%3Cpath d='M16 18 Q21 15 23 18' stroke='%2395d5b2' stroke-width='1.2' fill='none'/%3E%3C/svg%3E"/>
@@ -3103,7 +3103,7 @@ body {
 
   <span class="subtitle">数据驾驶舱</span>
 
-  <span class="badge">数据截至 2026-11-09</span>
+  <span class="badge">数据截至 2026-11-16</span>
 
 </div>
 
@@ -9151,8 +9151,8 @@ const PAIN_BU_DATA = [
   {
     key: 'tax',
     name: 'Tax 税务',
-    value: 524,
-    delta: 5,
+    value: 554,
+    delta: 30,
     color: '#e11d48',
     soft: 'linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%)',
     fill: 'linear-gradient(90deg, #fb7185 0%, #e11d48 100%)',
@@ -11179,6 +11179,14 @@ const MGMT_WEEKLY = [
     noteScene: '',
     noteSku: '',
     noteCase: '' },
+  { date: '2026-11-16', factors: 1851, pains: 1153, scenes: 631, sku: 287, cases: 302,
+    newCM: 0, newLegal: 0, newTax: 30, newSkuCM: 0, newSkuLegal: 0, newSkuTax: 0,
+    note: '按11月16日导出核对：30条税务痛点由未同步转为已同步，总数1123 → 1153条，法律、资本持平，无上线痛点移出或跨BU调整。全量导出1606条，未同步453条不计入上线统计；P-159-1A、P-167-1B、P-205-1C、P-211-1C、P-215-1B五条原未同步记录未出现在本次导出中，原因待确认，不影响上线增量。其他资产沿用上期已核对数据。',
+    noteFactor: '',
+    notePain: '1、新增上线30条税务痛点；总计1153条，法律416、税务554、资本183。2、新增内容涉及澳大利亚税务与房产、股权捐赠及传承、出资验资、持股平台退出与清算、GP管理费与Carry、境外税款抵免与美国申报、香港秘书服务、地方优惠与财政补贴。3、P-194-1A预期效果及法规栏已修复；P-044-1B、P-006-3-1D预期效果仍为空，待补充。',
+    noteScene: '',
+    noteSku: '',
+    noteCase: '' },
 ];
 
 function _mgmtResolve(snap) {
@@ -11202,7 +11210,7 @@ function _mgmtDeltaBadge(delta, colorPos) {
 // 规则：以 date 为键，当前数据版本内用户编辑版优先；代码固化新口径后自动失效旧缓存。
 const MGMT_WEEKLY_USER_KEY = 'mgmt_weekly_user';
 const MGMT_WEEKLY_USER_VERSION_KEY = 'mgmt_weekly_user_version';
-const MGMT_WEEKLY_DATA_VERSION = '2026-11-09-mgmt-pain-1123-factor-1851-case-302-sku-287';
+const MGMT_WEEKLY_DATA_VERSION = '2026-11-16-mgmt-pain-1153-factor-1851-case-302-sku-287';
 function _mgmtGetWeekly() {
   let user = null;
   try {
